@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "meu-produto-mcp": {
+      "serverUrl": "https://api.exemplo.com.br/mcp",
+      "tools": {
+        "meu_produto_resumo": {
+          "eager": true
+        },
+        "meu_produto_buscar": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

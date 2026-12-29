@@ -1,0 +1,18 @@
+{
+  "name": "meu-produto-mcp",
+  "displayName": "Meu Produto (Dados Auditados)",
+  "version": "1.0.0",
+  "description": "Conecta agentes de IA aos dados oficiais e operacoes seguras do Meu Produto via servidor MCP remoto com proveniencia rastreavel.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Mostre o resumo executivo dos principais indicadores atualizados no Meu Produto",
+    "Busque registros por cidade ou categoria com link oficial e data de coleta",
+    "Compare a evolucao historica dos ultimos 12 meses destacando fontes oficiais"
+  ],
+  "author": {
+    "name": "Sua Empresa ou Comunidade",
+    "url": "https://exemplo.com.br"
+  },
+  "homepage": "https://exemplo.com.br/sobre/",
+  "repository": "https://github.com/ReiJr/ai-plugin-marketplace-starter"
+}
